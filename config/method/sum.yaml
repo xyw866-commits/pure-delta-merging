@@ -1,0 +1,7 @@
+# Modified from the upstream Iso-Merging implementation (danielm1405/iso-merging).
+name: sum
+k: 100
+auto_alpha_search: true
+manual_alpha: 1.0
+
+full_name: ${method.name}_k=${method.k}

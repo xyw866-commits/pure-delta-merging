@@ -1,0 +1,7 @@
+name: pure_delta
+top_k_ratio: 0.1
+singular_value: 0.8
+auto_alpha_search: true
+manual_alpha: 1.0
+
+full_name: ${method.name}_topk=${method.top_k_ratio}_singular=${method.singular_value}
